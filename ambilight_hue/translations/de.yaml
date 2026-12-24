@@ -1,0 +1,40 @@
+configuration:
+  entertainment_area:
+    name: Entertainment-Bereich
+    description: Name des Entertainment-Bereichs aus der Hue App. Leer lassen, wenn es nur einen gibt.
+  brightness:
+    name: Helligkeit (%)
+    description: Wie hell die Lampen im Vergleich zum Ambilight leuchten.
+  smoothing:
+    name: Glättung
+    description: 0 = sofortige Farbwechsel, 0.9 = sehr weiche Übergänge. 0.3 ist ein guter Start.
+  poll_rate:
+    name: Abfragen pro Sekunde
+    description: Wie oft die Farben beim Fernseher abgefragt werden. 20 reicht meistens.
+  only_when_ambilight_on:
+    name: Nur bei eingeschaltetem Ambilight
+    description: Lampen folgen nur, wenn das Ambilight am Fernseher an ist. So schaltest du es bequem mit der Fernbedienung ein und aus.
+  swap_left_right:
+    name: Links und rechts tauschen
+    description: Einschalten, falls die Lampen links die Farben von rechts zeigen.
+  flip_vertical:
+    name: Oben und unten tauschen
+    description: Einschalten, falls oben und unten vertauscht sind.
+  channel_overrides:
+    name: Feste Zuordnungen
+    description: "Optional. Einträge wie 3=links, 5=oben oder 7=alle. Die Kanalnummern stehen im Protokoll der App."
+  tv_host:
+    name: Adresse des Fernsehers
+    description: Nur nötig, wenn die Philips-TV-Integration nicht in Home Assistant eingerichtet ist.
+  tv_username:
+    name: TV-Benutzername
+    description: Nur nötig, wenn die Philips-TV-Integration nicht in Home Assistant eingerichtet ist.
+  tv_password:
+    name: TV-Passwort
+    description: Nur nötig, wenn die Philips-TV-Integration nicht in Home Assistant eingerichtet ist.
+  hue_host:
+    name: Adresse der Hue Bridge
+    description: Nur nötig, wenn die Hue-Integration nicht in Home Assistant eingerichtet ist.
+  log_level:
+    name: Protokoll-Stufe
+    description: debug zeigt mehr Einzelheiten bei der Fehlersuche.

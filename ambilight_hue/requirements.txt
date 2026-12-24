@@ -1,0 +1,2 @@
+python-mbedtls==2.10.1
+requests==2.32.3

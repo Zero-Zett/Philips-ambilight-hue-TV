@@ -1,0 +1,44 @@
+name: "Ambilight → Hue"
+version: "1.0.0"
+slug: ambilight_hue
+url: https://github.com/Zero-Zett/Philips-ambilight-hue-TV
+description: >-
+  Überträgt die Ambilight-Farben deines Philips-Fernsehers live auf deine
+  Hue-Lampen, auch mit der Hue Bridge Pro.
+arch:
+  - amd64
+init: false
+startup: application
+boot: auto
+map:
+  - type: homeassistant_config
+    read_only: true
+options:
+  entertainment_area: ""
+  brightness: 100
+  smoothing: 0.3
+  poll_rate: 20
+  only_when_ambilight_on: true
+  swap_left_right: false
+  flip_vertical: false
+  channel_overrides: []
+  tv_host: ""
+  tv_username: ""
+  tv_password: ""
+  hue_host: ""
+  log_level: info
+schema:
+  entertainment_area: str?
+  brightness: int(1,100)
+  smoothing: float(0,0.95)
+  poll_rate: int(1,30)
+  only_when_ambilight_on: bool
+  swap_left_right: bool
+  flip_vertical: bool
+  channel_overrides:
+    - str
+  tv_host: str?
+  tv_username: str?
+  tv_password: password?
+  hue_host: str?
+  log_level: list(debug|info|warning)

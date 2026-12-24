@@ -1,0 +1,30 @@
+configuration:
+  entertainment_area:
+    name: Entertainment area
+    description: Name of the entertainment area from the Hue app. Leave empty if there is only one.
+  brightness:
+    name: Brightness (%)
+  smoothing:
+    name: Smoothing
+    description: 0 = instant colour changes, 0.9 = very soft transitions.
+  poll_rate:
+    name: Polls per second
+  only_when_ambilight_on:
+    name: Only while Ambilight is on
+  swap_left_right:
+    name: Swap left and right
+  flip_vertical:
+    name: Swap top and bottom
+  channel_overrides:
+    name: Fixed assignments
+    description: "Optional. Entries like 3=left, 5=top or 7=all."
+  tv_host:
+    name: TV address
+  tv_username:
+    name: TV username
+  tv_password:
+    name: TV password
+  hue_host:
+    name: Hue Bridge address
+  log_level:
+    name: Log level
